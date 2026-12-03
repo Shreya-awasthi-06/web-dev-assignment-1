@@ -1,0 +1,181 @@
+<!--
+  Section Name: B.Tech Core - Sec E
+  Project Name: Personal Portfolio Website (Web Dev I Lab Assignment 1)
+  Page Name: index.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shreya Awasthi | Personal Portfolio</title>
+</head>
+<body>
+
+  <!-- Accessibility: Skip to Main Content Link -->
+  <a href="#main-content">Skip to main content</a>
+
+  <!-- Header and Navigation -->
+  <header id="top">
+    <h1>Shreya Awasthi</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <h2>Welcome to My Portfolio</h2>
+      <p>
+        Hello! I am a B.Tech Computer Science and Engineering student building my foundation
+        in web development and programming. This is my personal portfolio website.
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <img
+        src="images/profile.jpg"
+        alt="Profile portrait of Shreya Awasthi"
+        width="180"
+      >
+      <p>
+        I am passionate about learning web development, writing clean code, and building
+        practical projects. Currently focused on mastering HTML, CSS, JavaScript, and Python
+        while exploring problem-solving and data-driven tools.
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <ul>
+        <li>
+          <article>
+            <h3>Personal Portfolio Website</h3>
+            <p>A semantic one-page portfolio website showcasing my bio, technical skills, projects, and contact form.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>Medium Blog Clone</h3>
+            <p>A clean article and blog layout modeled after Medium, structured using semantic HTML and CSS.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>Interactive Greeting Card</h3>
+            <p>A creative birthday greeting card webpage built to practice HTML page structure and layout design.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>User Registration &amp; Contact Form</h3>
+            <p>An accessible form webpage with input validation, labels, and placeholders for practicing form handling.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- Technical Skills Section -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <table border="1" cellpadding="8">
+        <thead>
+          <tr>
+            <th scope="col">Skill</th>
+            <th scope="col">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Learning</td>
+          </tr>
+          <tr>
+            <td>Python</td>
+            <td>Beginner</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label><br>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+          >
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          >
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            cols="30"
+            placeholder="Enter your message"
+            required
+          ></textarea>
+        </p>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Shreya Awasthi. All rights reserved.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
